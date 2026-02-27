@@ -1,0 +1,27 @@
+# conda env
+env/
+.conda/
+
+# data files
+data/
+*.parquet
+*.csv
+*.txt
+*.arff
+*.jpg
+
+# python cache
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# models
+*.pkl
+*.joblib
+*.h5
+
+# OS
+.DS_Store
+Thumbs.db
